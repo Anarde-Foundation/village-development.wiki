@@ -20,7 +20,7 @@ Activate environment by - ``` source 'environment_name'/bin/activate ```
    pip install django==2.1
 ```
 
-3. Install mysqlclient - 
+3. Install mysqlclient - version (1.4.4 )
 
 ``` pip install mysqlclient ```
 
