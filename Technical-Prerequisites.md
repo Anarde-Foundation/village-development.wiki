@@ -40,7 +40,7 @@
    pip install django==2.1
    ```
 
-3. **MySQL Client - (version-1.4.4)**
+7. **MySQL Client - (version-1.4.4)**
    With Python3.x.x, you require mysqlclient and not mysqlconnector. For this first try installing mysqlclient in virtual env as below
 
    ```
@@ -56,7 +56,14 @@
    _Note: Mysql runs in 32 bit mode on win. Hence 'mysqlclient-1.4.2-cp37-cp37m-win32.whl' was compatible on my windows 2010 machine. (Refer link [Stackoverflow question - python-3-7-failed-building-wheel-for-mysql-python](https://stackoverflow.com/questions/51117503/python-3-7-failed-building-wheel-for-mysql-python))_
  
 
-4. After all is set, create `superuser` for the django admin project by going go to your project dir - /village-development/code_base and executing following command - 
+8. Run all DB scripts 
+
+9. At terminal, 
+   * go to folder `village-development\code_base`
+   * When still in virtual environment, run, `python manage.py migrate admin`
+   * followed by, `python manage.py migrate auth`, `python manage.py migrate contenttypes`, `python manage.py migrate sessions`
+
+10. After all is set, create `superuser` for the django admin project by going go to your project dir - /village-development/code_base and executing following command - 
 
    ``` 
    python manage.py createsuperuser
@@ -64,5 +71,5 @@
 
    _set username (admin) and password (of your choice) for superuser._
 
-
+9. 
 
