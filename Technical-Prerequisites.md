@@ -71,5 +71,8 @@
 
    _set username (admin) and password (of your choice) for superuser._
 
-9. 
-
+11. For using Datatables with django install django-datatables-view 
+    
+   ```
+   pip install django-datatables-view 
+   ```
