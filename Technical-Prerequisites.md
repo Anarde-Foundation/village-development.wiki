@@ -76,3 +76,8 @@
    ```
    pip install django-datatables-view 
    ```
+12. For integrating with metabase install PyJWT.
+   ```
+   pip install PyJWT 
+   ```
+
