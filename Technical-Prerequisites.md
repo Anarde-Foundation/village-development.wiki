@@ -80,4 +80,13 @@
      ```
       pip install PyJWT 
      ```
-
+13. For generating pdf reports install these:
+      ```
+      pip install PyPDF2                 
+      pip install reportlab              
+      pip install xhtml2pdf            
+    ```
+    Check the versions:
+    PyPDF2-1.26.0
+    reportlab-3.5.28
+    xhtml2pdf-0.2.3
