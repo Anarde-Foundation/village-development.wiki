@@ -82,7 +82,5 @@
      ```
 13. For generating pdf reports install these:
       ```
-      pip install PyPDF2                 
-      pip install reportlab              
-      pip install xhtml2pdf            
+      pip install Weasyprint       
     ```
