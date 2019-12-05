@@ -84,3 +84,7 @@
       ```
       pip install Weasyprint       
     ```
+14. For storing images on s3 cloud install boto3
+    ```
+      pip install boto3 
+    ```
