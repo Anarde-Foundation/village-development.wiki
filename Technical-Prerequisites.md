@@ -61,9 +61,11 @@
 9. At terminal, 
    * go to folder `village-development\code_base`
    * When still in virtual environment, run, `python manage.py migrate admin`
-   * followed by, `python manage.py migrate auth`, `python manage.py migrate contenttypes`, `python manage.py migrate sessions`
+   * followed by, `python manage.py migrate auth`, `python manage.py migrate contenttypes`, `python manage.py 
+     migrate sessions`
 
-10. After all is set, create `superuser` for the django admin project by going go to your project dir - /village-development/code_base and executing following command - 
+10. After all is set, create `superuser` for the django admin project by going go to your project dir - 
+     /village-development/code_base and executing following command - 
 
    ``` 
    python manage.py createsuperuser
