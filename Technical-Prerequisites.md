@@ -90,3 +90,25 @@
     ```
       pip install boto3 
     ```
+
+15. Updating metabase
+
+      a.   First stop the metabase service, if its running using
+
+           
+           sudo systemctl stop metabase.service
+           
+
+      b.   Next, get latest version of metabase jsr file using below command
+
+           
+           export VER=<latest-version-of-jar-file> (For e.g. 0.33.6)
+           wget http://downloads.metabase.com/v${VER}/metabase.jar
+           
+
+
+      c.   Lastly start metabase service again
+
+           
+           sudo systemctl start metabase.service
+           
