@@ -111,4 +111,8 @@
 
            
            sudo systemctl start metabase.service
-           
+     
+16. For seeing metabase graphs in reports.    (works only on python>=3.6)
+    ```
+      pip install requests-html 
+    ```
